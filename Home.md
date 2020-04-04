@@ -4,7 +4,7 @@
 
 **最新发布页：**[guose.cc](https://guose.cc)
 
-（发送任意邮件自动回复国色最新地址）：guose8@gmail.com
+**（发送任意邮件自动回复国色最新地址）：guose8@gmail.com**
 
 **以下为国色最新地址：**
 
