@@ -1,6 +1,8 @@
 **Welcome to the - 国色!**
 
-永久地址：[国色.com](https://www.国色.com)
+**永久地址：**[国色.com](https://国色.com)
+
+**发布页地址：**[guose.cc](https://www.guose.cc)
 
 **最新地址：**
 
