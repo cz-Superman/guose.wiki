@@ -3,6 +3,7 @@
 永久地址：[国色.com](https://www.国色.com)
 
 **最新地址：**
+
 [guose01.com](http://guose2.com)
 
 [guose02.com](http://guose02.com)
