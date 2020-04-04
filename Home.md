@@ -8,13 +8,13 @@
 
 **以下为国色最新地址：**
 
-[guose01.com](http://guose2.com)
+[guose01.com](http://guose01.com)
 
 [guose02.com](http://guose02.com)
 
-[guose03.com](http://guose02.com)
+[guose03.com](http://guose03.com)
 
-[guose04.com](http://guose02.com)
+[guose04.com](http://guose04.com)
 
-[guose05.com](http://guose02.com)
+[guose05.com](http://guose05.com)
 
