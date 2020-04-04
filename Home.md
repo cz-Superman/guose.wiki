@@ -2,7 +2,7 @@
 
 **永久地址：**[国色.com](https://国色.com)
 
-**发布页地址：**[guose.cc](https://www.guose.cc)
+**最新发布页：**[guose.cc](https://guose.cc)
 
 **最新地址：**
 
